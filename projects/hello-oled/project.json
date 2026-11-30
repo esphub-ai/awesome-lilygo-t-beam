@@ -1,0 +1,13 @@
+{
+  "id": "30b54167-0b1d-4167-8725-151fa413bbf6",
+  "name": "T-Beam SUPREME V3.0 Hello OLED",
+  "description": "Show “EspHub” on the onboard monochrome OLED over I²C.",
+  "boards": [
+    "lilygo/t-beam-supreme-v3-0"
+  ],
+  "upstream": "https://github.com/Xinyuan-LilyGO/LilyGo-LoRa-Series/blob/5f537f1783933eae79723478c80b69d8c1530b99/examples/OLED/SH1106PrintUTF8/SH1106PrintUTF8.ino",
+  "tags": [
+    "example"
+  ],
+  "author_id": "lilygo"
+}
